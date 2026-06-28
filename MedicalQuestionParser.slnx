@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MedicalQuestionParser.App/MedicalQuestionParser.App.csproj" />
+    <Project Path="src/MedicalQuestionParser.Core/MedicalQuestionParser.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MedicalQuestionParser.Core.Tests/MedicalQuestionParser.Core.Tests.csproj" />
+  </Folder>
+</Solution>

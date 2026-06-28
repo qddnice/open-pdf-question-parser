@@ -1,0 +1,2 @@
+[console_scripts]
+medical-question-worker = medical_question_worker.cli:main

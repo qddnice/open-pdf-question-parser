@@ -1,0 +1,15 @@
+bin/
+obj/
+.vs/
+.vscode/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.user
+*.suo
+artifacts/
+cache/
+logs/
+*.db
+*.sqlite
